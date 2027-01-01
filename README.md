@@ -8,6 +8,10 @@ This project analyzes 20,000 synthetic employee records to identify employee att
 
 **Business Objective:** Understand why employees leave, identify departments and employee groups with higher attrition rates, and recommend practical retention strategies.
 
+## Dashboard Preview
+
+![HR Executive Dashboard](HR_Dashboard.png)
+
 ## Tools & Technologies
 
 - Microsoft Excel
@@ -17,8 +21,8 @@ This project analyzes 20,000 synthetic employee records to identify employee att
 - Interactive Dashboards and Dropdown Filters
 
 ## Download Project Files
-
 - [Download Excel Dashboard](HR_Workforce_Intelligence_Employee_Retention_Analysis.xlsx)
+
 - [View SQL Analysis](hr_attrition_analysis.sql)
 
 ## Excel Dashboard Features
@@ -92,9 +96,11 @@ The SQL script contains six analytical queries:
 
 ## Project Structure
 
-- `HR_Workforce_Intelligence_Employee_Retention_Analysis.xlsx` – Excel dashboard and analysis.
-- `hr_attrition_analysis.sql` – SQL analytical queries.
-- `README.md` – Project documentation.
+- [Download Excel Dashboard](HR_Workforce_Intelligence_Employee_Retention_Analysis.xlsx)
+- [View SQL Analysis](hr_attrition_analysis.sql)
+- [View Dashboard Screenshot](HR_Dashboard.png)
+- [Project Documentation](README.md)
+
 
 ## Methodology
 
